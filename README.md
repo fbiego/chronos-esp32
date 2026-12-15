@@ -19,9 +19,10 @@ Setup your ESP32 as a smartwatch and connect to Chronos app over BLE.
 
 ## Companion App
 
-<a href='https://chronos.ke/app?id=esp32'><img alt='Download Chronos' height="100px" src='https://chronos.ke/img/chronos.png'/></a>
+| Android | iOS |
+| -------- | -------- |
+| <a href='https://chronos.ke/app?id=esp32'><img alt='Download Chronos' height="100px" src='https://chronos.ke/img/chronos.png'/></a> | <a href='https://chronos.ke/app?id=esp32&platform=ios'><img alt='Download Chronos' height="100px" src='https://chronos.ke/img/chronos-ios.png'/></a> |
 
-[`Chronos`](https://chronos.ke/app?id=esp32)
 
 ## API
 
